@@ -1,0 +1,17 @@
+collection:
+  query: "industrial robotic arm"
+  target_count: 150
+  output_dir: "data"
+  max_pages: 8
+  request_timeout_ms: 20000
+annotation:
+  model_id: "IDEA-Research/grounding-dino-tiny"
+  box_threshold: 0.30
+  text_threshold: 0.25
+training:
+  image_size: 224
+  batch_size: 8
+  epochs: 20
+  learning_rate: 0.001
+  patience: 5
+  seed: 42
