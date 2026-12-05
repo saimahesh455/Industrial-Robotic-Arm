@@ -168,14 +168,3 @@ pytest -q
 | `llm_auditor.py` | Retrieval pipeline + Python audit tools + optional LLM tool calling |
 | `requirements.txt` | Pinned direct dependencies |
 | `README.md` | Setup, architecture, commands and demo instructions |
-
-## Before submission
-1. Run the collector and verify at least 150 valid images.
-2. Validate `instances.json`.
-3. Complete a training run and retain actual TensorBoard logs/checkpoint.
-4. Run both tool scenarios and save their actual outputs.
-5. Add a short end-to-end demo transcript to this README.
-6. Ensure you have permission to share the dataset and model weights.
-7. Push to a **private** GitHub repository and invite the reviewer as a collaborator.
-
-Do not commit API keys, private credentials, copyrighted images without permission, or large model weights unless the reviewer requests them.
